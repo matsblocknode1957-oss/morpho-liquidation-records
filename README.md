@@ -18,12 +18,14 @@ A shared, open dataset of liquidation-episode records across Morpho markets on m
 | `data/arbitrum/` | Arbitrum One |
 | `data/ethereum/` | Ethereum mainnet |
 | `data/rwa-oracle-gaps/` | Cross-chain RWA oracle gap observations |
+| `data/resupply/` | Per-transaction rows behind `pledged_back_usd` and off-pool refinances (own format, see its README) |
 | `data/oracle-vs-pool/` | Pool price vs market oracle, per minute and per day (own format, see its README) |
 
 ## Contributors
 
 - @Dimanoshe (Morpho forum) — Base
 - @mat (Morpho forum) · [matsblocknode1957-oss](https://github.com/matsblocknode1957-oss) (FintechCheck) — Arbitrum, Ethereum, RWA oracle gaps
+- @9992D (SigmaLabs) — Base pool price vs market oracle
 
 ## Licence
 

@@ -18,7 +18,8 @@ from typing import Final, NamedTuple, TextIO
 ROOT: Final = Path(__file__).resolve().parent.parent
 DATA: Final = ROOT / "data"
 TEMPLATE: Final = DATA / "TEMPLATE.csv"
-OTHER_FORMATS: Final = frozenset({"rwa-oracle-gaps", "oracle-vs-pool"})  # data/ folders without episodes
+# data/ folders without episodes
+OTHER_FORMATS: Final = frozenset({"rwa-oracle-gaps", "oracle-vs-pool", "resupply"})
 NUMBER: Final = re.compile(r"-?[0-9]+(\.[0-9]+)?")
 COUNT: Final = re.compile(r"[1-9][0-9]*")
 UTC_TIME: Final = re.compile(r"\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(Z|\+00:00)", re.ASCII)
