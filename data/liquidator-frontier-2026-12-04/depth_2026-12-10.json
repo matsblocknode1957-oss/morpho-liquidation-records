@@ -1,0 +1,50 @@
+[
+ {
+  "path": "cbBTC -0.05%-> USDC",
+  "sell": "cbBTC",
+  "buy": "USDC",
+  "price": 48690.09,
+  "sellable": 17.2108,
+  "budget": 0.0419
+ },
+ {
+  "path": "cbBTC -0.05%-> WETH",
+  "sell": "cbBTC",
+  "buy": "WETH",
+  "price": 32.834323342691036,
+  "sellable": 138.5536,
+  "budget": 0.0419
+ },
+ {
+  "path": "cbBTC -0.05%-> WETH -0.05%-> USDC",
+  "sell": "cbBTC",
+  "buy": "USDC",
+  "price": 48687.12,
+  "sellable": 7.8412,
+  "budget": 0.0419
+ },
+ {
+  "path": "cbBTC -0.05%-> WETH -0.3%-> USDC",
+  "sell": "cbBTC",
+  "buy": "USDC",
+  "price": 48490.35,
+  "sellable": 128.8768,
+  "budget": 0.0419
+ },
+ {
+  "path": "cbETH -0.05%-> WETH",
+  "sell": "cbETH",
+  "buy": "WETH",
+  "price": 1.1440988538774337,
+  "sellable": 9.62921875,
+  "budget": 0.069
+ },
+ {
+  "path": "cbETH -0.05%-> WETH -0.05%-> USDC",
+  "sell": "cbETH",
+  "buy": "USDC",
+  "price": 1696.5240999999999,
+  "sellable": 9.6221875,
+  "budget": 0.069
+ }
+]
