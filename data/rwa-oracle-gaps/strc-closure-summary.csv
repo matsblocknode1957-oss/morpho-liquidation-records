@@ -1,0 +1,2 @@
+asset,closures,gap_min_pct,gap_p05_pct,gap_median_pct,gap_p95_pct,gap_max_pct,gap_std_pct,log_gap_std_pct,closures_beyond_100bps,closures_beyond_300bps,closures_beyond_420bps
+STRC,76,-0.8257,-0.5117,0.1206,1.9305,9.0653,1.2015,1.1616,9,1,1
